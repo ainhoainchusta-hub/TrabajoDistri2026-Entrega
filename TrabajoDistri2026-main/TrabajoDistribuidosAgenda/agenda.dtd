@@ -1,0 +1,25 @@
+<!ELEMENT agenda (evento*)>
+<!ELEMENT evento (titulo, descripcion?, fecha_inicio, hora_inicio, fecha_fin, hora_fin, participantes, adjuntos?)>
+<!ATTLIST evento
+    id ID #REQUIRED
+    tipo (individual | compartido) #REQUIRED
+    creador CDATA #REQUIRED
+    version CDATA #REQUIRED
+>
+
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT fecha_inicio (#PCDATA)>
+<!ELEMENT hora_inicio (#PCDATA)>
+<!ELEMENT fecha_fin (#PCDATA)>
+<!ELEMENT hora_fin (#PCDATA)>
+
+<!ELEMENT participantes (usuario+)>
+<!ELEMENT usuario (#PCDATA)>
+
+<!ELEMENT adjuntos (adjunto*)>
+<!ELEMENT adjunto (#PCDATA)>
+<!ATTLIST adjunto
+    categoria (foto | fichero | video) #REQUIRED
+    tamano CDATA #REQUIRED
+>

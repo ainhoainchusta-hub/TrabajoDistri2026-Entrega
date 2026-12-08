@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE agenda SYSTEM "agenda.dtd">
+<agenda>
+    <evento creador="AInhoa" id="ev1" tipo="individual" version="1">
+        <titulo>Hola</titulo>
+        <descripcion>Hola</descripcion>
+        <fecha_inicio>2026-12-08</fecha_inicio>
+        <hora_inicio>10:00</hora_inicio>
+        <fecha_fin>2026-12-08</fecha_fin>
+        <hora_fin>11:00</hora_fin>
+        <participantes>
+            <usuario>AInhoa</usuario>
+        </participantes>
+    </evento>
+</agenda>

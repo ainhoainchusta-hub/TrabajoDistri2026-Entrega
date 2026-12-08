@@ -1,0 +1,6 @@
+[2026-12-06T11:44:50.838485] Ainhoa | LOGIN | Dispositivo: Portatil
+[2026-12-06T11:45:31.2697859] Ainhoa | CREAR_EVENTO | ev1 (Estudio)
+[2026-12-06T11:46:22.8376364] Ainhoa | EDITAR_EVENTO | ev1 v2
+[2026-12-06T11:47:01.1483256] Ainhoa | SUBIR_ADJUNTO | ev1 -> triangulos azules.jpg (foto)
+[2026-12-06T11:49:31.1271753] Ainhoa | LOGIN | Dispositivo: portatil
+[2026-12-06T17:13:45.3399391] Ainhoa | LOGIN | Dispositivo: Portatil

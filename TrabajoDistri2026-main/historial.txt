@@ -1,0 +1,2 @@
+[2026-12-08T21:25:36.6319846] AInhoa | LOGIN | Dispositivo: Ordenador
+[2026-12-08T21:26:07.8108354] AInhoa | CREAR_EVENTO | ev1 (Hola)
